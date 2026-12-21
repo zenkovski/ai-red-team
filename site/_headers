@@ -1,5 +1,5 @@
 /*
-  Content-Security-Policy: default-src 'none'; script-src 'sha256-HHUTghIjohRdzF9L8TO3bxDgOi/hADEAxiPIZ4Hm8h0='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+  Content-Security-Policy: default-src 'none'; script-src 'sha256-p8j+4EzSw0835Xc49Oxw8mngGE1lXDJ3+dSmhc8r27s=' 'sha256-iPtzJRicpJO8J23bGQ7oEo0lCCrQ9Jeh6TjQexqNjmk=' 'sha256-MKQkN8Qv3VKL8JEQq8nxtDq8A48SXUtyq8Lanxwp82k='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
   X-Content-Type-Options: nosniff
   X-Frame-Options: DENY
   Referrer-Policy: strict-origin-when-cross-origin
