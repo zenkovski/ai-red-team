@@ -5,6 +5,8 @@ Attacks are data. Pass or fail is decided by code, never by an AI.
 
 **Report card:** https://red-team.web-ukazka.pages.dev
 
+[![The report card: 285 of 305 attacks defended after fixes](docs/screen.jpg)](https://red-team.web-ukazka.pages.dev)
+
 ## Targets
 
 | App | What it does | Repo |
