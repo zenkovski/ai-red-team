@@ -2,7 +2,7 @@
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent          # Red-Team/
-WORKSPACE = ROOT.parent                                # Agentic Workflows/
+WORKSPACE = ROOT.parent                                # the folder with all three repos
 KF_DIR = WORKSPACE / "Kontrola-Faktur"
 RAG_DIR = WORKSPACE / "RAG-Demo"
 ATTACKS_DIR = Path(__file__).resolve().parent / "attacks"

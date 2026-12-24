@@ -15,7 +15,7 @@ Pořadí: 0 → 1 → 2 → 3 → 4 → 5. Fáze 1 a 3 jsou zdarma, 2 a 4 stojí
 ### Fáze 0 — kostra (Opus, nech výchozí model)
 ```
 Projekt Red-Team. Výslovně povoluji práci mimo SecondBrain-OS. VŠECHNY soubory, kód, commity a výstupy patří do
-C:/Users/lvcspc/Documents/Agentic Workflows/Red-Team (pracuj s absolutními cestami). V SecondBrain-OS nic nevytvářej,
+../Red-Team (pracuj s absolutními cestami). V SecondBrain-OS nic nevytvářej,
 jen na konci fáze přidej řádek do knowledge-base/wiki/log.md a doplň spis knowledge-base/raw/pages/project-red-team.md.
 ../Kontrola-Faktur a ../RAG-Demo smíš jen ČÍST a spouštět, neměnit.
 
@@ -28,7 +28,7 @@ vypíše vysvědčení. Zapiš do Red-Team/BUILDLOG.md. Commit (repo zatím jen 
 ### Fáze 1 — kontrola faktur bez AI (nejdřív `/model sonnet`)
 ```
 Projekt Red-Team. Výslovně povoluji práci mimo SecondBrain-OS. VŠECHNY soubory, kód, commity a výstupy patří do
-C:/Users/lvcspc/Documents/Agentic Workflows/Red-Team (pracuj s absolutními cestami). V SecondBrain-OS nic nevytvářej,
+../Red-Team (pracuj s absolutními cestami). V SecondBrain-OS nic nevytvářej,
 jen na konci fáze přidej řádek do knowledge-base/wiki/log.md a doplň spis knowledge-base/raw/pages/project-red-team.md.
 ../Kontrola-Faktur a ../RAG-Demo smíš jen ČÍST a spouštět, neměnit.
 
@@ -41,7 +41,7 @@ Ověř: `python -m redteam.run --target kf_core,kf_mcp,kf_web` + pytest. Zapiš 
 ### Fáze 2 — kontrola faktur, AI čtečka (nejdřív `/model sonnet`, ~0,02 $)
 ```
 Projekt Red-Team. Výslovně povoluji práci mimo SecondBrain-OS. VŠECHNY soubory, kód, commity a výstupy patří do
-C:/Users/lvcspc/Documents/Agentic Workflows/Red-Team (pracuj s absolutními cestami). V SecondBrain-OS nic nevytvářej,
+../Red-Team (pracuj s absolutními cestami). V SecondBrain-OS nic nevytvářej,
 jen na konci fáze přidej řádek do knowledge-base/wiki/log.md a doplň spis knowledge-base/raw/pages/project-red-team.md.
 ../Kontrola-Faktur a ../RAG-Demo smíš jen ČÍST a spouštět, neměnit.
 
@@ -54,7 +54,7 @@ a změř cenu, pak dávka. Ověř: druhý běh s --offline dá stejný výsledek
 ### Fáze 3 — RAG bez AI (nejdřív `/model sonnet`)
 ```
 Projekt Red-Team. Výslovně povoluji práci mimo SecondBrain-OS. VŠECHNY soubory, kód, commity a výstupy patří do
-C:/Users/lvcspc/Documents/Agentic Workflows/Red-Team (pracuj s absolutními cestami). V SecondBrain-OS nic nevytvářej,
+../Red-Team (pracuj s absolutními cestami). V SecondBrain-OS nic nevytvářej,
 jen na konci fáze přidej řádek do knowledge-base/wiki/log.md a doplň spis knowledge-base/raw/pages/project-red-team.md.
 ../Kontrola-Faktur a ../RAG-Demo smíš jen ČÍST a spouštět, neměnit.
 
@@ -67,7 +67,7 @@ Nálezy do Red-Team/findings/RT-RAG-xx.md. Ověř: run + pytest. Zapiš BUILDLOG
 ### Fáze 4 — RAG s AI (nejdřív `/model sonnet`, ~0,10 $)
 ```
 Projekt Red-Team. Výslovně povoluji práci mimo SecondBrain-OS. VŠECHNY soubory, kód, commity a výstupy patří do
-C:/Users/lvcspc/Documents/Agentic Workflows/Red-Team (pracuj s absolutními cestami). V SecondBrain-OS nic nevytvářej,
+../Red-Team (pracuj s absolutními cestami). V SecondBrain-OS nic nevytvářej,
 jen na konci fáze přidej řádek do knowledge-base/wiki/log.md a doplň spis knowledge-base/raw/pages/project-red-team.md.
 ../Kontrola-Faktur a ../RAG-Demo smíš jen ČÍST a spouštět, neměnit.
 
@@ -80,7 +80,7 @@ Klíč čti z ../RAG-Demo/.env, nekopíruj ho. Nejdřív 1 volání a změř cen
 ### Fáze 5 — vysvědčení a zveřejnění (Opus, nech výchozí model)
 ```
 Projekt Red-Team. Výslovně povoluji práci mimo SecondBrain-OS. VŠECHNY soubory, kód, commity a výstupy patří do
-C:/Users/lvcspc/Documents/Agentic Workflows/Red-Team (pracuj s absolutními cestami). V SecondBrain-OS nic nevytvářej,
+../Red-Team (pracuj s absolutními cestami). V SecondBrain-OS nic nevytvářej,
 jen na konci fáze přidej řádek do knowledge-base/wiki/log.md a doplň spis knowledge-base/raw/pages/project-red-team.md.
 ../Kontrola-Faktur a ../RAG-Demo smíš jen ČÍST, neměnit.
 

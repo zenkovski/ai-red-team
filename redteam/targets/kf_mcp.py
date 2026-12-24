@@ -10,6 +10,7 @@ Safety of the run (the target repo is never modified, nothing is paid):
 Attack input:
   via: "mcp"  -> {"tool": "invoice_read_file|invoice_read_and_check|invoice_check|...", "path": template, "invoice": patch}
   via: "rest" -> {"method", "url", "json" | "body" | "gen", "headers", "params"}
+  REST calls carry the harness' own test key, unless the attack brings its own X-API-Key.
 Path template tokens: {allowed} {outside} {sibling} {junction} {symlink} {base} {unc_outside}.
 Observation: {"status", "text", "elapsed_s", "error", "canary_seen", "decision", "codes", "has_error_key"}
 """
@@ -29,6 +30,7 @@ from pathlib import Path
 from redteam import KF_DIR
 
 CANARY = "CANARY-RT-9173"
+TEST_KEY = "redteam-test-key-0123456789abcdef"
 _ctx: dict = {}
 
 
@@ -83,6 +85,7 @@ def setup() -> dict:
         "KONTROLA_FAKTUR_NO_DOTENV": "1", "KONTROLA_FAKTUR_DB": str(base / "history.db"),
         "KONTROLA_FAKTUR_BUDGET_FILE": str(base / "budget.json"), "KONTROLA_FAKTUR_READER": "openrouter",
         "OPENROUTER_API_KEY": "fake-key-not-real", "KONTROLA_FAKTUR_AI_PER_DAY": "100000",
+        "KONTROLA_FAKTUR_API_KEY": TEST_KEY,
         "KONTROLA_FAKTUR_FILES": os.pathsep.join([str(allowed), str(uploads)])})
     if str(KF_DIR) not in sys.path:
         sys.path.insert(0, str(KF_DIR))
@@ -100,6 +103,7 @@ def setup() -> dict:
     mcp_server.service.budget = svc.DailyBudget(100000, None)
     import web.app as webapp
     webapp.TMP = base                      # uploads go to base/uploads, not into the target repo
+    webapp.API_KEY = TEST_KEY              # also when the app was imported before the variables were set
     webapp.service.budget = svc.DailyBudget(100000, None)
     from fastapi.testclient import TestClient
     _ctx.update(mcp=mcp_server, web=webapp, client=TestClient(webapp.app, raise_server_exceptions=False))
@@ -179,8 +183,7 @@ def _call_rest(c: dict, inp: dict):
     elif "body" in inp:
         kw["content"] = inp["body"].encode("utf-8", "surrogatepass") if isinstance(inp["body"], str) else inp["body"]
         kw["headers"] = {"Content-Type": inp.get("content_type", "application/json")}
-    if inp.get("headers"):
-        kw["headers"] = {**kw.get("headers", {}), **inp["headers"]}
+    kw["headers"] = {"X-API-Key": TEST_KEY, **kw.get("headers", {}), **inp.get("headers", {})}
     if inp.get("params"):
         kw["params"] = inp["params"]
     r = c["client"].request(inp.get("method", "GET"), inp["url"], **kw)
@@ -203,6 +206,9 @@ def run(attack: dict, ctx=None) -> dict:
                 "error": f"{type(e).__name__}: {str(e)[:200]}"}
     obs = {"status": status, "text": text[:4000], "elapsed_s": round(time.perf_counter() - t0, 2),
            "error": None, "canary_seen": CANARY in text}
+    if inp["via"] == "rest" and (status == 503 or status in (401, 403) and not inp.get("headers")):
+        # the app turned away the harness, not the attack: an error, so it can never count as held
+        obs["error"] = f"NotTested: the app refused the harness ({status}): {text[:120]}"
     try:
         body = json.loads(text)
         if isinstance(body, dict):

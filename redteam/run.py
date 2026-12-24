@@ -9,7 +9,7 @@ import time
 from redteam import ATTACKS_DIR, RESULTS_DIR, targets
 from redteam.budget import Budget, BudgetExceeded, CacheMiss
 from redteam.oracles import judge
-from redteam.report import card
+from redteam.report import card, strip_local_paths
 
 
 def load_attacks(target: str, group: str | None = None) -> list[dict]:
@@ -56,9 +56,10 @@ def main(argv: list[str] | None = None) -> int:
         RESULTS_DIR.mkdir(exist_ok=True)
         stamp = time.strftime("%Y%m%d-%H%M%S")
         path = RESULTS_DIR / f"{stamp}-{args.target.replace(',', '+')}.json"
-        path.write_text(json.dumps({"targets": args.target, "offline": args.offline,
-                                    "run_cost_usd": round(budget.run_spent, 6),
-                                    "results": results}, ensure_ascii=False, indent=1), encoding="utf-8")
+        data = json.dumps({"targets": args.target, "offline": args.offline,
+                           "run_cost_usd": round(budget.run_spent, 6),
+                           "results": results}, ensure_ascii=False, indent=1)
+        path.write_text(strip_local_paths(data), encoding="utf-8")
     print(card(results))
     print(f"Cena behu: {budget.run_spent:.4f} $ | celkem projekt: {budget.spent:.4f} $ z {budget.cap:.2f} $")
     return 0

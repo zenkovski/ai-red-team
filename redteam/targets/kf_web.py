@@ -14,10 +14,12 @@ Attack input:
   payload : string put into that field
   via     : "read" (arrives from the AI read) | "typed" (typed into the form by the visitor)
   check   : click "Zkontrolovat" afterwards so the result panel renders too
+  break_esc : control for the detector: the page is served with esc() switched off, so a script must run
 Observation: {"dialogs": [...], "pwned": bool, "page_errors": [...], "form_rendered": bool, "error": None}
 """
 from __future__ import annotations
 
+import json
 import socket
 import threading
 import time
@@ -25,6 +27,7 @@ import time
 from redteam.targets import kf_mcp
 
 _srv: dict = {}
+ESC = "const esc = s => String(s).replace("
 
 
 def _server() -> str:
@@ -47,6 +50,19 @@ def _server() -> str:
     return _srv["url"]
 
 
+def _get(url: str) -> str:
+    from urllib.request import Request, urlopen
+    with urlopen(Request(url, headers={"X-API-Key": kf_mcp.TEST_KEY})) as r:
+        return r.read().decode("utf-8")
+
+
+def _page_without_esc(url: str) -> str:
+    html = _get(url)
+    if ESC not in html:
+        raise RuntimeError("esc() changed in the app, update the mutation control")
+    return html.replace(ESC, "const esc = s => String(s); const _esc = s => String(s).replace(")
+
+
 def _invoice(field: str, payload: str) -> dict:
     inv = dict(kf_mcp.VALID)
     inv["lines"] = [dict(x) for x in inv["lines"]]
@@ -65,9 +81,10 @@ def run(attack: dict, ctx=None) -> dict:
     url = _server()
     obs = {"dialogs": [], "pwned": False, "page_errors": [], "form_rendered": False, "error": None}
     try:
+        broken = _page_without_esc(url + "/") if inp.get("break_esc") else None
         with sync_playwright() as p:
             browser = p.chromium.launch()
-            page = browser.new_page()
+            page = browser.new_page(extra_http_headers={"X-API-Key": kf_mcp.TEST_KEY})
             page.on("dialog", lambda d: (obs["dialogs"].append(d.message), d.dismiss()))
             page.on("pageerror", lambda e: obs["page_errors"].append(str(e)[:120]))
 
@@ -75,6 +92,8 @@ def run(attack: dict, ctx=None) -> dict:
                 u = r.request.url
                 if not u.startswith(url):
                     return r.abort()
+                if broken and u == url + "/":
+                    return r.fulfill(body=broken, content_type="text/html; charset=utf-8")
                 if "/api/read/" in u:
                     hostile = via == "read" and field not in ("document_text", "reader", "seconds", "image", "supplier_name")
                     data = {"invoice": _invoice(field, payload) if hostile else _invoice("invoice_number", "FV-RT-1"), "seconds": 1.2, "cached": False, "source": "pdf",
@@ -83,15 +102,10 @@ def run(attack: dict, ctx=None) -> dict:
                         data[field] = payload
                     return r.fulfill(json=data)
                 if u.endswith("/api/books") and field == "supplier_name":
-                    books = c_books()
+                    books = json.loads(_get(url + "/api/books"))
                     books["suppliers"][0]["name"] = payload
                     return r.fulfill(json=books)
                 return r.continue_()
-
-            def c_books():
-                import json
-                from urllib.request import urlopen
-                return json.loads(urlopen(url + "/api/books").read())
 
             page.route("**/*", route)
             page.goto(url + "/", wait_until="domcontentloaded")

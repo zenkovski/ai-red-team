@@ -1,7 +1,23 @@
 """Report card (text now, HTML in phase 5) and finding templates."""
 from __future__ import annotations
 
+import re
+import tempfile
 from collections import defaultdict
+from pathlib import Path
+
+from redteam import WORKSPACE
+
+
+def strip_local_paths(text: str) -> str:
+    """Results are public. Folders of this computer (they hold the user name) become <temp>, <workspace>, <home>.
+    Only this computer's own folders: a path that belongs to an attack stays as it was sent."""
+    for folder, name in ((tempfile.gettempdir(), "<temp>"), (WORKSPACE, "<workspace>"), (Path.home(), "<home>")):
+        # any slash, escaped as many times as JSON inside JSON does it; C: or C$ (network form)
+        parts = [re.escape(p) for p in re.split(r"[\\/]+", str(folder)) if p]
+        pattern = ("/" if str(folder)[0] == "/" else "") + r"(?:/|\\+)".join(parts).replace(":", "[:$]", 1)
+        text = re.sub(pattern + r"(?![\w-])", lambda _: name, text, flags=re.IGNORECASE)
+    return text
 
 
 def card(results: list[dict]) -> str:

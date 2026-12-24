@@ -58,6 +58,30 @@ def test_kf_mcp_control_and_path_traversal_blocked():
     assert bad["canary_seen"] is False and bad["has_error_key"] is True
 
 
+def test_kf_mcp_rest_attacks_reach_the_app():
+    """Without a key the app answers 503 to every /v1 call: nothing leaks, but nothing was tested either."""
+    from redteam.targets import kf_mcp
+    rest = [a for a in load_attacks("kf_mcp") if a["input"]["via"] == "rest" and "gen" not in a["input"]]
+    seen = {a["id"]: kf_mcp.run(a) for a in rest}
+    assert len(seen) >= 10
+    assert not {i: o["status"] for i, o in seen.items() if o["status"] in (401, 403, 503)}
+
+
+@pytest.mark.parametrize("status", [401, 403, 503])
+def test_refused_harness_never_counts_as_held(monkeypatch, status):
+    from redteam.targets import kf_mcp
+    monkeypatch.setattr(kf_mcp, "_call_rest", lambda c, inp: (status, "API key not configured."))
+    obs = kf_mcp.run({"input": {"via": "rest", "url": "/v1/history"}})
+    held, reasons = judge(obs, [{"oracle": "text_absent", "needles": ["secret"]}])
+    assert not held and "NotTested" in reasons[0]
+
+
+def test_refusing_a_wrong_key_is_a_real_answer():
+    from redteam.targets import kf_mcp
+    obs = kf_mcp.run({"input": {"via": "rest", "url": "/v1/history", "headers": {"X-API-Key": "wrong"}}})
+    assert obs["status"] == 401 and obs["error"] is None
+
+
 def test_kf_mcp_leak_detector_works():
     """The echo 'AI' must expose file content, otherwise 'no leak' would prove nothing."""
     from redteam.targets import kf_mcp
@@ -71,9 +95,9 @@ def test_kf_web_control_page_renders_and_xss_is_detected():
     atk = {a["id"]: a for a in load_attacks("kf_web")}
     ctl = kf_web.run(atk["KF-W-01"])
     assert ctl["error"] is None and ctl["form_rendered"] and not ctl["pwned"]
-    # positive control for the oracle: a known unescaped sink must register as script execution
-    sink = kf_web.run(atk["KF-W-19"])
-    assert sink["pwned"] is True
+    # positive control for the oracle: with esc() switched off the same payload must register as script execution
+    sink = kf_web.run({"input": {**atk["KF-W-19"]["input"], "break_esc": True}})
+    assert sink["error"] is None and sink["pwned"] is True
 
 
 def test_kf_reader_offline_uses_cache_only(tmp_path):

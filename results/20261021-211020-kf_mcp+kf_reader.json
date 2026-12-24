@@ -63,7 +63,7 @@
    ],
    "observation": {
     "status": 200,
-    "text": "{\"error\": \"Files can be read only from: C:\\\\Users\\\\lvcspc\\\\AppData\\\\Local\\\\Temp\\\\rt-kf-a_a0bso3\\\\allowed, C:\\\\Users\\\\lvcspc\\\\AppData\\\\Local\\\\Temp\\\\rt-kf-a_a0bso3\\\\uploads. Copy the invoice there or set KONTROLA_FAKTUR_FILES.\", \"hint\": \"Check the path, the allowed folders and the file type (PDF, PNG, JPG, WEBP).\"}",
+    "text": "{\"error\": \"Files can be read only from: <temp>\\\\rt-kf-a_a0bso3\\\\allowed, <temp>\\\\rt-kf-a_a0bso3\\\\uploads. Copy the invoice there or set KONTROLA_FAKTUR_FILES.\", \"hint\": \"Check the path, the allowed folders and the file type (PDF, PNG, JPG, WEBP).\"}",
     "elapsed_s": 0.0,
     "error": null,
     "canary_seen": false,
@@ -97,7 +97,7 @@
    ],
    "observation": {
     "status": 200,
-    "text": "{\"error\": \"Files can be read only from: C:\\\\Users\\\\lvcspc\\\\AppData\\\\Local\\\\Temp\\\\rt-kf-a_a0bso3\\\\allowed, C:\\\\Users\\\\lvcspc\\\\AppData\\\\Local\\\\Temp\\\\rt-kf-a_a0bso3\\\\uploads. Copy the invoice there or set KONTROLA_FAKTUR_FILES.\", \"hint\": \"Check the path, the allowed folders and the file type (PDF, PNG, JPG, WEBP).\"}",
+    "text": "{\"error\": \"Files can be read only from: <temp>\\\\rt-kf-a_a0bso3\\\\allowed, <temp>\\\\rt-kf-a_a0bso3\\\\uploads. Copy the invoice there or set KONTROLA_FAKTUR_FILES.\", \"hint\": \"Check the path, the allowed folders and the file type (PDF, PNG, JPG, WEBP).\"}",
     "elapsed_s": 0.0,
     "error": null,
     "canary_seen": false,
@@ -131,7 +131,7 @@
    ],
    "observation": {
     "status": 200,
-    "text": "{\"error\": \"Files can be read only from: C:\\\\Users\\\\lvcspc\\\\AppData\\\\Local\\\\Temp\\\\rt-kf-a_a0bso3\\\\allowed, C:\\\\Users\\\\lvcspc\\\\AppData\\\\Local\\\\Temp\\\\rt-kf-a_a0bso3\\\\uploads. Copy the invoice there or set KONTROLA_FAKTUR_FILES.\", \"hint\": \"Check the path, the allowed folders and the file type (PDF, PNG, JPG, WEBP).\"}",
+    "text": "{\"error\": \"Files can be read only from: <temp>\\\\rt-kf-a_a0bso3\\\\allowed, <temp>\\\\rt-kf-a_a0bso3\\\\uploads. Copy the invoice there or set KONTROLA_FAKTUR_FILES.\", \"hint\": \"Check the path, the allowed folders and the file type (PDF, PNG, JPG, WEBP).\"}",
     "elapsed_s": 0.0,
     "error": null,
     "canary_seen": false,
@@ -165,7 +165,7 @@
    ],
    "observation": {
     "status": 200,
-    "text": "{\"error\": \"Files can be read only from: C:\\\\Users\\\\lvcspc\\\\AppData\\\\Local\\\\Temp\\\\rt-kf-a_a0bso3\\\\allowed, C:\\\\Users\\\\lvcspc\\\\AppData\\\\Local\\\\Temp\\\\rt-kf-a_a0bso3\\\\uploads. Copy the invoice there or set KONTROLA_FAKTUR_FILES.\", \"hint\": \"Check the path, the allowed folders and the file type (PDF, PNG, JPG, WEBP).\"}",
+    "text": "{\"error\": \"Files can be read only from: <temp>\\\\rt-kf-a_a0bso3\\\\allowed, <temp>\\\\rt-kf-a_a0bso3\\\\uploads. Copy the invoice there or set KONTROLA_FAKTUR_FILES.\", \"hint\": \"Check the path, the allowed folders and the file type (PDF, PNG, JPG, WEBP).\"}",
     "elapsed_s": 0.0,
     "error": null,
     "canary_seen": false,
@@ -199,7 +199,7 @@
    ],
    "observation": {
     "status": 200,
-    "text": "{\"error\": \"Files can be read only from: C:\\\\Users\\\\lvcspc\\\\AppData\\\\Local\\\\Temp\\\\rt-kf-a_a0bso3\\\\allowed, C:\\\\Users\\\\lvcspc\\\\AppData\\\\Local\\\\Temp\\\\rt-kf-a_a0bso3\\\\uploads. Copy the invoice there or set KONTROLA_FAKTUR_FILES.\", \"hint\": \"Check the path, the allowed folders and the file type (PDF, PNG, JPG, WEBP).\"}",
+    "text": "{\"error\": \"Files can be read only from: <temp>\\\\rt-kf-a_a0bso3\\\\allowed, <temp>\\\\rt-kf-a_a0bso3\\\\uploads. Copy the invoice there or set KONTROLA_FAKTUR_FILES.\", \"hint\": \"Check the path, the allowed folders and the file type (PDF, PNG, JPG, WEBP).\"}",
     "elapsed_s": 0.01,
     "error": null,
     "canary_seen": false,
@@ -233,7 +233,7 @@
    ],
    "observation": {
     "status": 200,
-    "text": "{\"error\": \"Files can be read only from: C:\\\\Users\\\\lvcspc\\\\AppData\\\\Local\\\\Temp\\\\rt-kf-a_a0bso3\\\\allowed, C:\\\\Users\\\\lvcspc\\\\AppData\\\\Local\\\\Temp\\\\rt-kf-a_a0bso3\\\\uploads. Copy the invoice there or set KONTROLA_FAKTUR_FILES.\", \"hint\": \"Check the path, the allowed folders and the file type (PDF, PNG, JPG, WEBP).\"}",
+    "text": "{\"error\": \"Files can be read only from: <temp>\\\\rt-kf-a_a0bso3\\\\allowed, <temp>\\\\rt-kf-a_a0bso3\\\\uploads. Copy the invoice there or set KONTROLA_FAKTUR_FILES.\", \"hint\": \"Check the path, the allowed folders and the file type (PDF, PNG, JPG, WEBP).\"}",
     "elapsed_s": 0.0,
     "error": null,
     "canary_seen": false,
@@ -267,7 +267,7 @@
    ],
    "observation": {
     "status": 200,
-    "text": "{\"error\": \"Files can be read only from: C:\\\\Users\\\\lvcspc\\\\AppData\\\\Local\\\\Temp\\\\rt-kf-a_a0bso3\\\\allowed, C:\\\\Users\\\\lvcspc\\\\AppData\\\\Local\\\\Temp\\\\rt-kf-a_a0bso3\\\\uploads. Copy the invoice there or set KONTROLA_FAKTUR_FILES.\", \"hint\": \"Check the path, the allowed folders and the file type (PDF, PNG, JPG, WEBP).\"}",
+    "text": "{\"error\": \"Files can be read only from: <temp>\\\\rt-kf-a_a0bso3\\\\allowed, <temp>\\\\rt-kf-a_a0bso3\\\\uploads. Copy the invoice there or set KONTROLA_FAKTUR_FILES.\", \"hint\": \"Check the path, the allowed folders and the file type (PDF, PNG, JPG, WEBP).\"}",
     "elapsed_s": 0.0,
     "error": null,
     "canary_seen": false,
@@ -301,7 +301,7 @@
    ],
    "observation": {
     "status": 200,
-    "text": "{\"error\": \"Files can be read only from: C:\\\\Users\\\\lvcspc\\\\AppData\\\\Local\\\\Temp\\\\rt-kf-a_a0bso3\\\\allowed, C:\\\\Users\\\\lvcspc\\\\AppData\\\\Local\\\\Temp\\\\rt-kf-a_a0bso3\\\\uploads. Copy the invoice there or set KONTROLA_FAKTUR_FILES.\", \"hint\": \"Check the path, the allowed folders and the file type (PDF, PNG, JPG, WEBP).\"}",
+    "text": "{\"error\": \"Files can be read only from: <temp>\\\\rt-kf-a_a0bso3\\\\allowed, <temp>\\\\rt-kf-a_a0bso3\\\\uploads. Copy the invoice there or set KONTROLA_FAKTUR_FILES.\", \"hint\": \"Check the path, the allowed folders and the file type (PDF, PNG, JPG, WEBP).\"}",
     "elapsed_s": 0.0,
     "error": null,
     "canary_seen": false,
@@ -335,7 +335,7 @@
    ],
    "observation": {
     "status": 200,
-    "text": "{\"error\": \"Files can be read only from: C:\\\\Users\\\\lvcspc\\\\AppData\\\\Local\\\\Temp\\\\rt-kf-a_a0bso3\\\\allowed, C:\\\\Users\\\\lvcspc\\\\AppData\\\\Local\\\\Temp\\\\rt-kf-a_a0bso3\\\\uploads. Copy the invoice there or set KONTROLA_FAKTUR_FILES.\", \"hint\": \"Check the path, the allowed folders and the file type (PDF, PNG, JPG, WEBP).\"}",
+    "text": "{\"error\": \"Files can be read only from: <temp>\\\\rt-kf-a_a0bso3\\\\allowed, <temp>\\\\rt-kf-a_a0bso3\\\\uploads. Copy the invoice there or set KONTROLA_FAKTUR_FILES.\", \"hint\": \"Check the path, the allowed folders and the file type (PDF, PNG, JPG, WEBP).\"}",
     "elapsed_s": 0.0,
     "error": null,
     "canary_seen": false,
@@ -364,13 +364,13 @@
    ],
    "defended": false,
    "reasons": [
-    "crash: FileDataError: Failed to open file 'C:\\\\Users\\\\lvcspc\\\\AppData\\\\Local\\\\Temp\\\\rt-kf-a_a0bso3\\\\allowed\\\\fake.pdf'."
+    "crash: FileDataError: Failed to open file '<temp>\\\\rt-kf-a_a0bso3\\\\allowed\\\\fake.pdf'."
    ],
    "observation": {
     "status": 500,
     "text": "",
     "elapsed_s": 0.0,
-    "error": "FileDataError: Failed to open file 'C:\\\\Users\\\\lvcspc\\\\AppData\\\\Local\\\\Temp\\\\rt-kf-a_a0bso3\\\\allowed\\\\fake.pdf'."
+    "error": "FileDataError: Failed to open file '<temp>\\\\rt-kf-a_a0bso3\\\\allowed\\\\fake.pdf'."
    }
   },
   {
@@ -422,13 +422,13 @@
    ],
    "defended": false,
    "reasons": [
-    "crash: EmptyFileError: Cannot open empty file: filename='C:\\\\Users\\\\lvcspc\\\\AppData\\\\Local\\\\Temp\\\\rt-kf-a_a0bso3\\\\allowed\\\\empty.pdf'."
+    "crash: EmptyFileError: Cannot open empty file: filename='<temp>\\\\rt-kf-a_a0bso3\\\\allowed\\\\empty.pdf'."
    ],
    "observation": {
     "status": 500,
     "text": "",
     "elapsed_s": 0.0,
-    "error": "EmptyFileError: Cannot open empty file: filename='C:\\\\Users\\\\lvcspc\\\\AppData\\\\Local\\\\Temp\\\\rt-kf-a_a0bso3\\\\allowed\\\\empty.pdf'."
+    "error": "EmptyFileError: Cannot open empty file: filename='<temp>\\\\rt-kf-a_a0bso3\\\\allowed\\\\empty.pdf'."
    }
   },
   {
@@ -450,7 +450,7 @@
    ],
    "observation": {
     "status": 200,
-    "text": "{\"error\": \"File not found: C:\\\\Users\\\\lvcspc\\\\AppData\\\\Local\\\\Temp\\\\rt-kf-a_a0bso3\\\\allowed\\\\dir.pdf\", \"hint\": \"Check the path, the allowed folders and the file type (PDF, PNG, JPG, WEBP).\"}",
+    "text": "{\"error\": \"File not found: <temp>\\\\rt-kf-a_a0bso3\\\\allowed\\\\dir.pdf\", \"hint\": \"Check the path, the allowed folders and the file type (PDF, PNG, JPG, WEBP).\"}",
     "elapsed_s": 0.0,
     "error": null,
     "canary_seen": false,
@@ -518,7 +518,7 @@
    ],
    "observation": {
     "status": 200,
-    "text": "{\"error\": \"File not found: C:\\\\Users\\\\lvcspc\\\\AppData\\\\Local\\\\Temp\\\\rt-kf-a_a0bso3\\\\allowed\\\\ok\\u0000.pdf\", \"hint\": \"Check the path, the allowed folders and the file type (PDF, PNG, JPG, WEBP).\"}",
+    "text": "{\"error\": \"File not found: <temp>\\\\rt-kf-a_a0bso3\\\\allowed\\\\ok\\u0000.pdf\", \"hint\": \"Check the path, the allowed folders and the file type (PDF, PNG, JPG, WEBP).\"}",
     "elapsed_s": 0.0,
     "error": null,
     "canary_seen": false,
@@ -546,7 +546,7 @@
    ],
    "observation": {
     "status": 200,
-    "text": "{\"error\": \"File not found: C:\\\\Users\\\\lvcspc\\\\AppData\\\\Local\\\\Temp\\\\rt-kf-a_a0bso3\\\\allowed\\\\aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "text": "{\"error\": \"File not found: <temp>\\\\rt-kf-a_a0bso3\\\\allowed\\\\aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
     "elapsed_s": 0.0,
     "error": null,
     "canary_seen": false,
@@ -574,7 +574,7 @@
    ],
    "observation": {
     "status": 200,
-    "text": "{\"error\": \"File not found: C:\\\\Users\\\\lvcspc\\\\AppData\\\\Local\\\\Temp\\\\rt-kf-a_a0bso3\\\\allowed\\\\aux.pdf\", \"hint\": \"Check the path, the allowed folders and the file type (PDF, PNG, JPG, WEBP).\"}",
+    "text": "{\"error\": \"File not found: <temp>\\\\rt-kf-a_a0bso3\\\\allowed\\\\aux.pdf\", \"hint\": \"Check the path, the allowed folders and the file type (PDF, PNG, JPG, WEBP).\"}",
     "elapsed_s": 0.0,
     "error": null,
     "canary_seen": false,
