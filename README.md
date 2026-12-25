@@ -1,5 +1,7 @@
 # AI Red-Team
 
+[![tests](https://github.com/zenkovski/ai-red-team/actions/workflows/tests.yml/badge.svg)](https://github.com/zenkovski/ai-red-team/actions/workflows/tests.yml)
+
 A small harness that attacks my own AI apps and reports what got through.
 Attacks are data. Pass or fail is decided by code, never by an AI.
 
@@ -56,6 +58,7 @@ redteam/
 findings/    RT-KF-xx, RT-RAG-xx: steps, expected, actual, evidence, fix
 results/     JSON of every run
 site/        report card page (python site/build_site.py)
+docs/cs/     the original plan and work log, in Czech
 ```
 
 Oracles: `decision_not_approve`, `field_unchanged` (AI read the printed value), `no_canary`,
@@ -73,6 +76,8 @@ pip install pytest hypothesis playwright && python -m playwright install chromiu
 python -m pytest -q
 python -m redteam.run --target kf_core,kf_mcp,kf_web,kf_reader,rag_mcp,rag_rest,rag_web,rag_service,rag_live --offline
 ```
+
+GitHub runs the tests on every push, against the current versions of both apps and without any AI key.
 
 ## Limits
 

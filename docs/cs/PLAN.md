@@ -1,6 +1,6 @@
 # AI Red-Team Pack: plán
 
-Stav: **naplánováno, nic nepostaveno** (21. 10. 2026). Start po fázích, viz [START.md](START.md).
+Původní plán z 21. 10. 2026. Fáze 0 až 5 jsou hotové, výsledky jsou v [README](../../README.md). Postup po fázích: [START.md](START.md).
 
 ## Cíl
 

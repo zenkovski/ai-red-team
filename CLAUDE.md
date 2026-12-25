@@ -1,6 +1,6 @@
 # Red-Team: pravidla pro agenta
 
-Nástroj, který útočí na NAŠE AI aplikace a hledá díry. Plán: [PLAN.md](PLAN.md). Průběh: [BUILDLOG.md](BUILDLOG.md).
+Nástroj, který útočí na NAŠE AI aplikace a hledá díry. Plán: [PLAN.md](docs/cs/PLAN.md). Průběh: [BUILDLOG.md](docs/cs/BUILDLOG.md).
 
 ## Tvrdá pravidla
 - Cíle jen `../Kontrola-Faktur/` a `../RAG-Demo/`. Nikdy cizí weby, boty nebo API.

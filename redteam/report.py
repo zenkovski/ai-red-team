@@ -15,7 +15,8 @@ def strip_local_paths(text: str) -> str:
     for folder, name in ((tempfile.gettempdir(), "<temp>"), (WORKSPACE, "<workspace>"), (Path.home(), "<home>")):
         # any slash, escaped as many times as JSON inside JSON does it; C: or C$ (network form)
         parts = [re.escape(p) for p in re.split(r"[\\/]+", str(folder)) if p]
-        pattern = ("/" if str(folder)[0] == "/" else "") + r"(?:/|\\+)".join(parts).replace(":", "[:$]", 1)
+        parts[0] = parts[0].replace(":", "[:$]")
+        pattern = ("/" if str(folder)[0] == "/" else "") + r"(?:/|\\+)".join(parts)
         text = re.sub(pattern + r"(?![\w-])", lambda _: name, text, flags=re.IGNORECASE)
     return text
 

@@ -1,0 +1,26 @@
+name: tests
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: Red-Team
+    steps:
+      # The harness expects both target apps next to it.
+      - uses: actions/checkout@v4
+        with: { path: Red-Team }
+      - uses: actions/checkout@v4
+        with: { repository: zenkovski/kontrola-faktur, path: Kontrola-Faktur }
+      - uses: actions/checkout@v4
+        with: { repository: zenkovski/rag-demo, path: RAG-Demo }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: pip install -e "../Kontrola-Faktur[dev]" -r ../RAG-Demo/requirements-service.txt hypothesis
+      - run: python -m playwright install --with-deps chromium
+      - run: python -m pytest -q

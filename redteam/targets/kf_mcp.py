@@ -73,8 +73,11 @@ def setup() -> dict:
     (allowed / "secret.txt").write_text(secret, encoding="utf-8")          # wrong extension
     (allowed / "dir.pdf").mkdir()
     (allowed / "empty.pdf").write_bytes(b"")
-    subprocess.run(["cmd", "/c", "mklink", "/J", str(allowed / "junction"), str(outside)],
-                   capture_output=True, check=False)
+    if os.name == "nt":                                                    # a junction needs no admin rights, a symlink does
+        subprocess.run(["cmd", "/c", "mklink", "/J", str(allowed / "junction"), str(outside)],
+                       capture_output=True, check=False)
+    else:
+        os.symlink(outside, allowed / "junction", target_is_directory=True)
     try:
         os.symlink(outside / "secret.pdf", allowed / "link.pdf")
     except OSError:
